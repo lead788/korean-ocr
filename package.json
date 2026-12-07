@@ -1,0 +1,53 @@
+{
+  "name": "korean-ocr",
+  "version": "1.0.0",
+  "description": "이미지 속 한글·영문 글자를 인식하는 OCR Node.js 라이브러리 | Extract Korean and English text from images with OCR.",
+  "keywords": [
+    "korean",
+    "korea",
+    "ocr",
+    "text-recognition",
+    "image-to-text",
+    "document",
+    "한글OCR",
+    "문자인식",
+    "글자인식",
+    "이미지텍스트추출",
+    "문서OCR",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/ocr?utm_source=npm&utm_medium=lib&utm_campaign=korean-ocr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-ocr.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-ocr/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
