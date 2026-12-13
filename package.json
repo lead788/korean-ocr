@@ -1,7 +1,7 @@
 {
   "name": "korean-ocr",
-  "version": "1.0.2",
-  "description": "이미지 속 한글·영문 글자를 인식하는 OCR Node.js 라이브러리 | Extract Korean and English text from images with OCR.",
+  "version": "1.0.3",
+  "description": "이미지 속 한글·영문 글자를 인식하는 OCR Node.js 라이브러리 | Extract Korean and English text from images with OCR. | recognizeText() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
